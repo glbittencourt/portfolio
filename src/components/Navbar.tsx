@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion';
 import { Menu, X } from 'lucide-react';
 import { useState } from 'react';
+import logo from '../assets/logo.png';
 
 const navLinks = [
   { name: 'Início', href: '#home' },
@@ -22,9 +23,7 @@ export function Navbar() {
             className="flex-shrink-0"
           >
             <a href="#" className="flex items-center gap-2">
-              <span className="text-2xl font-bold bg-gradient-to-r from-emerald-400 to-emerald-600 bg-clip-text text-transparent">
-                GeoWeb
-              </span>
+              <img src={logo} alt="GeoWeb Logo" className="h-10 w-auto" />
             </a>
           </motion.div>
           

@@ -1,4 +1,5 @@
 import { Github, Linkedin, Mail } from 'lucide-react';
+import logo from '../assets/logo.png';
 
 export function Footer() {
   const currentYear = new Date().getFullYear();
@@ -8,9 +9,7 @@ export function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
         
         <div className="flex flex-col items-center md:items-start text-center md:text-left">
-          <span className="text-2xl font-bold bg-gradient-to-r from-emerald-400 to-emerald-600 bg-clip-text text-transparent mb-2">
-            GeoWeb
-          </span>
+          <img src={logo} alt="GeoWeb Logo" className="h-12 w-auto mb-4" />
           <p className="text-gray-500 text-sm">
             Construindo experiências digitais memoráveis.
           </p>

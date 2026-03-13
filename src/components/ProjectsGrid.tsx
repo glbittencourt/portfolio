@@ -41,7 +41,7 @@ const projectsData = [
 
 export function ProjectsGrid() {
   return (
-    <section id="projects" className="py-24 bg-dark/50 px-4 sm:px-6 lg:px-8">
+    <section id="projects" className="py-24 px-4 sm:px-6 lg:px-8">
       <div className="max-w-7xl mx-auto">
         <div className="mb-16">
           <h2 className="text-4xl md:text-5xl font-bold mb-4">
