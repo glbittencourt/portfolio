@@ -34,7 +34,7 @@ export function Background() {
       
       {/* Blurred glowing blobs for depth */}
       <motion.div
-        className="absolute top-[10%] left-[15%] w-96 h-96 bg-primary/10 rounded-full blur-[120px]"
+        className="absolute top-[10%] left-[15%] w-96 h-96 bg-[radial-gradient(circle_at_center,rgba(16,185,129,0.2)_0%,transparent_60%)] rounded-full"
         animate={{
           x: [0, 30, 0],
           y: [0, 40, 0],
@@ -47,7 +47,7 @@ export function Background() {
         }}
       />
       <motion.div
-        className="absolute bottom-[20%] right-[10%] w-[40rem] h-[40rem] bg-primary/10 rounded-full blur-[150px]"
+        className="absolute bottom-[20%] right-[10%] w-[40rem] h-[40rem] bg-[radial-gradient(circle_at_center,rgba(16,185,129,0.15)_0%,transparent_60%)] rounded-full"
         animate={{
           x: [0, -50, 0],
           y: [0, -30, 0],
