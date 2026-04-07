@@ -1,78 +1,44 @@
-<<<<<<< HEAD
-# React + TypeScript + Vite
+# Portfólio Pessoal
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Sobre o Projeto
+Desenvolvimento do meu portfólio pessoal de desenvolvimento. O projeto foi concebido para atuar como uma vitrine digital elegante e funcional, priorizando a apresentação visual dos meus projetos, habilidades técnicas, trajetória profissional e facilidade de contato.
 
-Currently, two official plugins are available:
+## Objetivos Estratégicos
+- **Experiência do Usuário (UX):** Implementação de navegação fluida e intuitiva com foco em destacar os projetos e qualificações.
+- **Performance:** Otimização de carregamento e renderização utilizando Vite e React.
+- **Mobile-First:** Interface totalmente responsiva adaptada para oferecer a melhor experiência em qualquer tamanho de tela.
+- **Design System:** Design moderno, limpo e sofisticado, para transmitir profissionalismo e qualidade técnica.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Stack Tecnológica
+- **Core:** React 19 com TypeScript (garantia de tipagem estática e segurança de código).
+- **Styling:** Tailwind CSS para estilização utilitária rápida e escalável.
+- **Animações:** Framer Motion para transições suaves, micro-interações e efeitos dinâmicos.
+- **Ícones:** Lucide React para representação semântica nas seções e botões.
+- **Tooling:** Vite para um ambiente de desenvolvimento ágil e build otimizada de alta velocidade.
 
-## React Compiler
+## Arquitetura e Funcionalidades
+- **Apresentação de Projetos:** Exibição detalhada dos projetos desenvolvidos e tecnologias aplicadas.
+- **Componentes Reutilizáveis:** Estruturas modulares focadas em manutenibilidade e escalabilidade.
+- **Experiência Visual (UX/UI):** Animações e transições fluidas que enriquecem a interatividade e a navegação.
+- **Contatos e Redes:** Integração direta para comunicação via e-mail e acesso aos perfis profissionais (LinkedIn, GitHub).
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Instruções de Desenvolvimento
 
-## Expanding the ESLint configuration
+1. **Instalação de dependências:**
+   ```bash
+   npm install
+   ```
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+2. **Iniciando o ambiente de desenvolvimento:**
+   ```bash
+   npm run dev
+   ```
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+3. **Gerando a build para produção:**
+   ```bash
+   npm run build
+   ```
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+---
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
-
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
-=======
-# portfolio
-Portfolio pessoal
->>>>>>> 753c7d36f132b60e973ae10a6ffdbfe625757857
+Desenvolvido por **Geovani Bittencourt** — [@glbittencourt](https://github.com/glbittencourt) https://www.glbittencourt.me
